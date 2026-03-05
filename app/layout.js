@@ -8,14 +8,14 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Suzuki - Find Your Perfect Car",
+  title: "Suzuki - Fatih",
   description:
     "Suzuki is your trusted destination for finding the perfect car. Browse through our extensive collection of new and used cars.",
   keywords:
     "car listings, used cars, new cars, car search, car finder, buy car, sell car, car price, car comparison, india",
   authors: [{ name: "Suzuki" }],
   openGraph: {
-    title: "Suzuki - Find Your Perfect Car",
+    title: "Suzuki - Fatih",
     description:
       "Suzuki is your trusted destination for finding the perfect car. Browse through our extensive collection of new and used cars.",
     type: "website",
@@ -24,7 +24,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Suzuki - Find Your Perfect Car",
+    title: "Suzuki - Fatih",
     description:
       "Suzuki is your trusted destination for finding the perfect car. Browse through our extensive collection of new and used cars.",
   },
